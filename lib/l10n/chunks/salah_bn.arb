@@ -1,0 +1,93 @@
+{
+  "@_SALAH_PRAYER_SECTION": "Salah and Prayer times feature strings",
+
+  "salah": "সালাত",
+  "salahTrackerTitle": "সালাত ট্র্যাকার",
+  "salahTrackerQuote": "নিশ্চয়ই নির্ধারিত সময়ে নামাজ মুমিনদের উপর ফরজ করা হয়েছে।",
+  "todaysPrayers": "আজকের নামাজ",
+  "weeklyOverview": "সাপ্তাহিক সারাংশ",
+  "weeklyProgress": "সাপ্তাহিক অগ্রগতি",
+  "byPrayer": "নামাজ অনুযায়ী",
+  "prayersCompleted": "{total} টির মধ্যে {completed} টি নামাজ সম্পন্ন",
+  "@prayersCompleted": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "prayed": "পড়া হয়েছে",
+  "yourProgress": "আপনার অগ্রগতি",
+  "markAllAsPrayed": "সব পড়া হয়েছে চিহ্নিত করুন",
+  "unmarkAllAsPrayed": "সব চিহ্ন মুছুন",
+
+  "fajr": "ফজর",
+  "sunrise": "সূর্যোদয়",
+  "dhuhr": "যোহর",
+  "asr": "আসর",
+  "sunset": "সূর্যাস্ত",
+  "maghrib": "মাগরিব",
+  "isha": "ইশা",
+  "imsak": "ইমসাক",
+  "suhoor": "সেহরি",
+  "iftar": "ইফতার",
+  "duha": "দুহা",
+
+  "duhaTime": "চাশতের সময়",
+  "prohibitedTime": "নিষিদ্ধ সময়",
+  "duhaTimeRange": "দুহা: {startTime} - {endTime}",
+  "@duhaTimeRange": {
+    "placeholders": {
+      "startTime": {
+        "type": "String"
+      },
+      "endTime": {
+        "type": "String"
+      }
+    }
+  },
+
+  "nextPrayerIn": "{countdown} পর {prayer}",
+  "@nextPrayerIn": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      },
+      "countdown": {
+        "type": "String"
+      }
+    }
+  },
+  "imsakWithTime": "ইমসাক {time}",
+  "@imsakWithTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sunriseWithTime": "সূর্যোদয় {time}",
+  "@sunriseWithTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+
+  "qibla": "কিবলা",
+  "mosque": "মসজিদ",
+  "hajj": "হাজ্জ",
+  "siyam": "সিয়াম",
+  "zakat": "যাকাত",
+  "halal": "হালাল",
+  "sihr": "সিহর",
+  "namesOfAllah": "৯৯ নাম",
+
+  "prayerTimesLabel": "নামাজের সময়",
+  "prayerTimesNotification": "নামাজের সময় নোটিফিকেশন",
+  "prayerTimesNotificationDesc": "নোটিফিকেশন বারে নামাজের সময় দেখান"
+}

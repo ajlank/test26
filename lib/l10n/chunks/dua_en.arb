@@ -1,0 +1,74 @@
+{
+  "@_DUA_RUQYAH_SECTION": "Dua and Ruqyah feature strings",
+
+  "dua": "Dua",
+  "duas": "Duas",
+  "duaAndRuqyah": "Dua & Ruqyah",
+  "duaAndRuqyahDescription": "A comprehensive collection of authentic duas and ruqyah from Quran and Sunnah",
+  "dailyDuas": "Daily Duas",
+  "morningAndEvening": "Morning-Evening",
+  "ruqyah": "Ruqyah",
+  "spiritualHealing": "Spiritual Healing",
+  "categories": "Categories",
+  "browseByCategory": "Browse by category",
+  "subcat": "Subcategories",
+  "subcategoriesCount": "{count} Subcategories",
+  "@subcategoriesCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+
+  "jumpDua": "Jump",
+  "dailyDua": "Daily",
+  "duaInfo": "Dua Info",
+  "duaSchedule": "Schedule",
+  "searchDuaRuqyah": "Search Dua & Ruqyah",
+  "duaHomePage": "Dua Home Page",
+  "todaysDua": "Today's Dua",
+
+  "morningEveningDuas": "Morning-Evening",
+  "morningDua": "Morning Dua",
+  "quranicDuas": "Quranic Duas",
+  "prophetsDuas": "Prophet's Duas",
+  "dailyLifeDuas": "Daily Life Duas",
+  "travelingDuas": "Traveling Duas",
+
+  "generalRuqyah": "General Ruqyah",
+  "evilEyeProtection": "Evil Eye Protection",
+  "sicknessHealing": "Sickness & Healing",
+  "briefRuqyah": "Brief Ruqyah",
+  "mediumRuqyah": "Medium Ruqyah",
+  "longRuqyah": "Long Ruqyah",
+
+  "searchBySubcategoriesName": "Search by Subcategories Name",
+  "didNotMatchSubcategories": "did not match any subcategories",
+  "duasCount": "Duas",
+  "topicsCount": "Topics",
+  "noDuasFound": "No duas found",
+  "subCategories": "Sub Categories",
+  "ruqyahSubCategories": "Ruqyah Sub Categories",
+  "duaCopiedToClipboard": "Dua copied to clipboard",
+  "duaBookmarked": "Dua bookmarked",
+  "shareFunctionalityComingSoon": "Share functionality coming soon",
+  "ruqyahCount": "Ruqyah",
+  "noRuqyahsFound": "No Ruqyahs Found",
+  "audioNotAvailable": "Audio not available for this dua",
+
+  "forStartingTheDayWithBlessings": "for starting the day with blessings",
+  "learnDuaRuqyahDaily": "Learn Dua & Ruqyah Daily",
+  "learnDuaRuqyahDailySubtitle": "Build a daily habit by reading, listening regularly.",
+
+  "duasCount": "{count} duas",
+  "@duasCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+
+  "totalDua": "Total Dua"
+}

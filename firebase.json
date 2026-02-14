@@ -1,0 +1,44 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "one-ummah-devsufi",
+          "appId": "1:192906393326:android:5e182b9b7faf9ddc69a5ff",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "one-ummah-devsufi",
+          "appId": "1:192906393326:ios:3607e81c35f19af769a5ff",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "one-ummah-devsufi",
+          "configurations": {
+            "android": "1:192906393326:android:5e182b9b7faf9ddc69a5ff",
+            "ios": "1:192906393326:ios:3607e81c35f19af769a5ff",
+            "macos": "1:192906393326:ios:3607e81c35f19af769a5ff",
+            "web": "1:192906393326:web:6311d6959132ca9969a5ff",
+            "windows": "1:192906393326:web:21e5293ac396501169a5ff"
+          }
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "one-ummah-devsufi",
+          "appId": "1:192906393326:ios:3607e81c35f19af769a5ff",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "@_SETTINGS_SECTION": "Settings feature strings",
+
+  "generalSettings": "সাধারণ সেটিংস",
+  "keepScreenOn": "স্ক্রিন চালু রাখুন",
+  "notificationSettings": "নোটিফিকেশন সেটিংস",
+  "settingsFeatureComingSoon": "সেটিংস ফিচার শীঘ্রই আসছে",
+  "version": "ভার্সন {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+
+  "viewSettings": "ভিউ সেটিংস",
+  "showArabic": "আরবি দেখান",
+  "showTranslation": "অনুবাদ দেখান",
+  "showReference": "রেফারেন্স দেখান",
+  "showChapter": "অধ্যায় দেখান",
+  "tashkeel": "তাশকীল",
+  "tajweedColor": "তাজউইদ রং",
+  "viewTajweedRules": "তাজউইদ নিয়ম দেখুন",
+  "wordByWord": "শব্দে শব্দে",
+  "selectLanguage": "ভাষা নির্বাচন করুন",
+  "arabicOrTranslationRequired": "আরবি বা অনুবাদের মধ্যে অন্তত একটি সক্রিয় থাকতে হবে",
+
+  "fontSettings": "ফন্ট সেটিংস",
+  "arabicFont": "আরবি ফন্ট",
+
+  "themeSettings": "থিম সেটিংস",
+
+  "audioSettings": "অডিও সেটিংস",
+  "onlineAudioStream": "অনলাইন অডিও স্ট্রিম",
+  "startSurah": "শুরুর সূরা",
+  "endSurah": "শেষের সূরা",
+  "selectReciter": "ক্বারী নির্বাচন",
+  "ayahRepeat": "আয়াত পুনরাবৃত্তি",
+  "playbackSpeed": "প্লেব্যাক স্পিড",
+  "playAudio": "অডিও চালান",
+  "selectStart": "শুরু নির্বাচন",
+  "selectEnd": "শেষ নির্বাচন",
+
+  "memorizationSettings": "মুখস্থ সেটিংস",
+
+  "settingsSupportTitle": "ওয়ান উম্মাহ অ্যাপকে বিজ্ঞাপনমুক্ত রাখতে সহায়তা করুন",
+  "settingsSupportBody": "যে ব্যক্তি মানুষকে সৎপথে ডাকে, তার জন্য তেমনই সওয়াব রয়েছে যেমন তাদের আছে যারা তা অনুসরণ করে, তাদের সওয়াব বিন্দুমাত্র কমবে না।",
+  "settingsSupportReference": "-সহীহ মুসলিম: ২৬৭৪",
+  "settingsSupportCta": "আমি সাহায্য করতে চাই",
+
+  "mainMenu": "মেইন মেনু",
+  "supportUs": "সাপোর্ট",
+  "others": "অন্যান্য",
+  "privacyPolicy": "গোপনীয়তা নীতি",
+  "copyrightWarning": "কপিরাইট সতর্কতা",
+  "aboutUs": "আমাদের সম্পর্কে",
+  "aboutThisApp": "এই অ্যাপ সম্পর্কে",
+  "thanksAndCredit": "ধন্যবাদ ও কৃতজ্ঞতা",
+  "contactUs": "যোগাযোগ করুন",
+  "giveRating": "রেটিং দিন",
+  "shareApp": "অ্যাপ শেয়ার করুন",
+  "visitWebsite": "ওয়েবসাইট দেখুন",
+  "goToDemoPage": "ডেমো পেজে যান",
+
+  "features": "ফিচারস",
+  "readAndListen": "পড়ুন ও শুনুন",
+  "propheticSayings": "নবীর বাণী",
+  "supplications": "দোয়া সমূহ",
+  "islamicDates": "ইসলামিক তারিখ",
+  "donate": "দান করুন",
+
+  "dailyNotification": "দৈনিক নোটিফিকেশন",
+  "dailyNotificationDesc": "দৈনিক রিমাইন্ডার পান",
+  "notificationNext": "পরবর্তী:",
+
+  "syncWithGoogle": "গুগলে সিঙ্ক করুন",
+  "syncWithGoogleMessage": "আপনার সংগ্রহ সংরক্ষণ করতে গুগলে সিঙ্ক করুন",
+  "signedIn": "সফলভাবে সাইন ইন হয়েছে",
+  "signedOut": "সফলভাবে সাইন আউট হয়েছে",
+  "signInFailed": "সাইন ইন ব্যর্থ হয়েছে",
+
+  "importSuccess": "সফলভাবে ইমপোর্ট হয়েছে",
+  "exportSuccess": "সফলভাবে এক্সপোর্ট হয়েছে",
+  "invalidFileFormat": "অবৈধ ফাইল ফরম্যাট",
+  "importButton": "ইম্পোর্ট",
+  "exportButton": "এক্সপোর্ট",
+  "exportDialogMessage1": "আপনার বুকমার্ক ও পিনগুলো ব্যাকআপের জন্য ",
+  "exportDialogExportWord": "'এক্সপোর্ট'",
+  "exportDialogMessage2": " বাটনে ক্লিক করুন এবং একটি ফোল্ডার নির্বাচন করুন।",
+  "exportDialogMessage3": "আপনার পূর্বের ব্যাকআপ রাখা বুকমার্ক ও পিনগুলো ফিরিয়ে আনতে ",
+  "exportDialogImportWord": "'ইম্পোর্ট'",
+  "exportDialogMessage4": " বাটনে ক্লিক করুন এবং আপনার ব্যাকআপ ফাইলটি নির্বাচন করুন।"
+}

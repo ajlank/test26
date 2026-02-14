@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Sun circle (positioned lower for afternoon) -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M12,14m-4.5,0a4.5,4.5 0,1 1,9 0a4.5,4.5 0,1 1,-9 0" />
+    <!-- Sun rays (shorter, afternoon style) -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M11,5h2v2.5h-2z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M2.5,13h2.5v2H2.5z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M19,13h2.5v2H19z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M5.64,7.05l1.77,-1.77l1.77,1.77l-1.77,1.77z" />
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M14.82,7.05l1.77,-1.77l1.77,1.77l-1.77,1.77z" />
+    <!-- Ground/horizon hint -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M3,21h18v1H3z" />
+</vector>

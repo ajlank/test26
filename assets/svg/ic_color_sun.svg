@@ -1,0 +1,19 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Dhuhr - Full Sun with rays -->
+
+  <!-- Rays -->
+  <g stroke="#f6c55b" stroke-width="6" stroke-linecap="round">
+    <line x1="50" y1="12" x2="50" y2="22" />
+    <line x1="50" y1="78" x2="50" y2="88" />
+    <line x1="12" y1="50" x2="22" y2="50" />
+    <line x1="78" y1="50" x2="88" y2="50" />
+    <line x1="23" y1="23" x2="30" y2="30" />
+    <line x1="70" y1="30" x2="77" y2="23" />
+    <line x1="23" y1="77" x2="30" y2="70" />
+    <line x1="70" y1="70" x2="77" y2="77" />
+  </g>
+
+  <!-- Sun Body -->
+  <circle cx="50" cy="50" r="22" fill="#ffe072" />
+  <path d="M 50,50 L 28,50 A 22,22 0 0 0 72,50 Z" fill="#f6c55b" transform="rotate(45, 50, 50)" />
+</svg>

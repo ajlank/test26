@@ -1,0 +1,74 @@
+{
+  "@_DUA_RUQYAH_SECTION": "Dua and Ruqyah feature strings",
+
+  "dua": "দোয়া",
+  "duas": "দোয়া",
+  "duaAndRuqyah": "দোয়া ও রুকইয়াহ",
+  "duaAndRuqyahDescription": "কুরআন এবং সুন্নাহ থেকে সঠিক দোয়া এবং রুকইয়াহর একটি সম্পূর্ণ সংগ্রহ",
+  "dailyDuas": "প্রতিদিনের দোয়া",
+  "morningAndEvening": "সকাল-সন্ধ্যা",
+  "ruqyah": "রুকইয়াহ",
+  "spiritualHealing": "আধ্যাত্মিক নিরাময়",
+  "categories": "বিভাগসমূহ",
+  "browseByCategory": "বিভাগ অনুযায়ী ব্রাউজ করুন",
+  "subcat": "সাবক্যাটাগরি",
+  "subcategoriesCount": "{count}টি সাবক্যাটাগরি",
+  "@subcategoriesCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+
+  "jumpDua": "জাম্প",
+  "dailyDua": "দৈনিক",
+  "duaInfo": "দোয়া তথ্য",
+  "duaSchedule": "শিডিউল",
+  "searchDuaRuqyah": "দোয়া ও রুকইয়াহ খুঁজুন",
+  "duaHomePage": "দোয়া হোম পেজ",
+  "todaysDua": "আজকের দোয়া",
+
+  "morningEveningDuas": "সকাল-সন্ধ্যা",
+  "morningDua": "সকালের দোয়া",
+  "quranicDuas": "কুরআনের দোয়া",
+  "prophetsDuas": "নবীজির দোয়া",
+  "dailyLifeDuas": "দৈনন্দিন জীবনের দোয়া",
+  "travelingDuas": "ভ্রমণের দোয়া",
+
+  "generalRuqyah": "সাধারণ রুকইয়াহ",
+  "evilEyeProtection": "বদনজর থেকে সুরক্ষা",
+  "sicknessHealing": "অসুস্থতা ও নিরাময়",
+  "briefRuqyah": "সংক্ষিপ্ত রুকিয়াহ",
+  "mediumRuqyah": "মাঝারি রুকিয়াহ",
+  "longRuqyah": "দীর্ঘ রুকিয়াহ",
+
+  "searchBySubcategoriesName": "সাবক্যাটাগরির নাম দিয়ে সার্চ করুন",
+  "didNotMatchSubcategories": "কোন সাবক্যাটাগরির সাথে মেলেনি",
+  "duasCount": "দোয়া",
+  "topicsCount": "বিষয়",
+  "noDuasFound": "কোন দোয়া পাওয়া যায়নি",
+  "subCategories": "সাবক্যাটাগরিসমূহ",
+  "ruqyahSubCategories": "রুকইয়াহ সাবক্যাটাগরিসমূহ",
+  "duaCopiedToClipboard": "দোয়া ক্লিপবোর্ডে কপি করা হয়েছে",
+  "duaBookmarked": "দোয়া বুকমার্ক করা হয়েছে",
+  "shareFunctionalityComingSoon": "শেয়ার করার সুবিধা শীঘ্রই আসছে",
+  "ruqyahCount": "রুকইয়াহ",
+  "noRuqyahsFound": "কোন রুকইয়াহ পাওয়া যায়নি",
+  "audioNotAvailable": "এই দোয়ার জন্য অডিও পাওয়া যায়নি",
+
+  "forStartingTheDayWithBlessings": "বরকতময় দিন শুরু করার জন্য",
+  "learnDuaRuqyahDaily": "দোয়া ও রুকিয়াহ শিখুন প্রতিদিন",
+  "learnDuaRuqyahDailySubtitle": "নিয়মিত পড়া ও শোনার মাধ্যমে দৈনিক অভ্যাস গড়ে তুলুন",
+
+  "duasCount": "{count} টি দোয়া",
+  "@duasCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+
+  "totalDua": "মোট দোয়া"
+}

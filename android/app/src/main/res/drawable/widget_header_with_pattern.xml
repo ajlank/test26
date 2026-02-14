@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background pattern image -->
+    <item>
+        <bitmap
+            android:src="@drawable/mosque_pattern_bg"
+            android:gravity="fill"
+            android:alpha="0.15" />
+    </item>
+    <!-- Semi-transparent gradient overlay -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="135"
+                android:startColor="#D906985C"
+                android:endColor="#E605874F"
+                android:type="linear" />
+            <corners
+                android:topLeftRadius="16dp"
+                android:topRightRadius="16dp" />
+        </shape>
+    </item>
+</layer-list>

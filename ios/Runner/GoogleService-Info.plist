@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBAHIyZ3nFfkZRjdvoeOYQDlH4SGZwE0QI</string>
+	<key>GCM_SENDER_ID</key>
+	<string>192906393326</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.example.oneUmmah</string>
+	<key>PROJECT_ID</key>
+	<string>one-ummah-devsufi</string>
+	<key>STORAGE_BUCKET</key>
+	<string>one-ummah-devsufi.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:192906393326:ios:3607e81c35f19af769a5ff</string>
+</dict>
+</plist>

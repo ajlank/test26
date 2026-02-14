@@ -1,0 +1,10 @@
+{
+  "@_RAMADAN_SECTION": "Ramadan feature strings",
+
+  "ramadanCountdown": "Ramadan Countdown",
+  "ramadanMubarak": "Ramadan Mubarak",
+  "ramadanStartsIn": "Ramadan starts in",
+  "ramadanEndsIn": "Ramadan ends in",
+  "ramadanCalendar": "Ramadan Calendar",
+  "ofRamadan": "of Ramadan"
+}

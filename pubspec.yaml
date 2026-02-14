@@ -1,0 +1,263 @@
+name: one_ummah
+description: "One Ummah - A Flutter application for the Muslim community."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+3
+
+environment:
+  sdk: ^3.8.1
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^4.4.0
+  cloud_firestore: ^6.1.2
+  firebase_auth: ^6.1.4
+  firebase_crashlytics: ^5.0.7
+  firebase_messaging: ^16.1.1
+  firebase_analytics: ^12.1.1
+  google_sign_in: ^7.2.0
+
+  # Internationalization
+  intl: ^0.20.2
+  flutter_localizations:
+    sdk: flutter
+  flutter_svg: ^2.2.1
+  get: ^4.7.2
+  get_it: ^9.2.0
+  path: ^1.9.1
+  package_info_plus: ^9.0.0
+  device_info_plus: ^11.3.3
+  flutter_html: ^3.0.0
+  skeletonizer: ^2.1.0
+  collection: ^1.18.0
+  equatable: ^2.0.5
+  adhan_dart: ^1.0.5
+  geolocator: ^14.0.2
+  flutter_compass: ^0.8.0
+  permission_handler: ^12.0.1
+  video_player: ^2.10.1
+  awesome_notifications: ^0.10.1
+
+  # Audio
+  just_audio: ^0.10.5
+  just_audio_background: ^0.0.1-beta.11
+  audio_session: ^0.2.2
+
+  # Islamic Calendar
+  hijri: ^3.0.0
+
+  # Database
+  drift: ^2.14.0
+  sqlite3_flutter_libs: ^0.5.0
+  sqflite: ^2.3.0
+  path_provider: ^2.1.0
+
+  # Network
+  dio: ^5.7.0
+
+  # Storage
+  hive: ^2.2.3
+
+  # Fonts
+  google_fonts: ^7.1.0
+
+  # Sharing
+  share_plus: ^12.0.1
+  url_launcher: ^6.2.5
+
+  # Scroll utilities
+  scrollable_positioned_list: ^0.3.8
+
+  # File picker for import/export
+  file_picker: ^10.3.8
+  archive: ^4.0.7
+  pdf: ^3.11.1
+  printing: ^5.13.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+  drift_dev: ^2.14.0
+  build_runner: ^2.4.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # Enable localization generation
+  generate: true
+
+  # Assets
+  assets:
+    - assets/svg/
+    - assets/svg/home_v3/
+    - assets/svg/category_svg/
+    - assets/svg/contact_us/
+    - assets/svg/support_us/
+    - assets/images/
+    - assets/images/reciters/
+    - assets/images/support_us/
+    - assets/fonts/
+    - assets/icons/
+    - assets/json/
+
+  # Custom fonts
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/poppins/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/poppins/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/poppins/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/poppins/Poppins-Bold.ttf
+          weight: 700
+
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/inter/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/inter/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/inter/Inter-Bold.ttf
+          weight: 700
+
+    - family: Koho
+      fonts:
+        - asset: assets/fonts/koho/KoHo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/koho/KoHo-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/koho/KoHo-Bold.ttf
+          weight: 700
+
+    - family: HindSiliguri
+      fonts:
+        - asset: assets/fonts/hind_siliguri/HindSiliguri-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/hind_siliguri/HindSiliguri-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/hind_siliguri/HindSiliguri-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/hind_siliguri/HindSiliguri-Bold.ttf
+          weight: 700
+
+    - family: AlQalamQuranMajeed
+      fonts:
+        - asset: assets/fonts/al_qalam_quran_majeed.ttf
+
+    - family: AmiriQuran
+      fonts:
+        - asset: assets/fonts/amiri_quran.ttf
+
+    - family: KFGQHafs
+      fonts:
+        - asset: assets/fonts/font_kfgq.ttf
+
+    - family: Kalpurush
+      fonts:
+        - asset: assets/fonts/kalpurush.ttf
+
+    - family: KitabRegular
+      fonts:
+        - asset: assets/fonts/kitab_regular.ttf
+
+    - family: Lateef
+      fonts:
+        - asset: assets/fonts/lateef.ttf
+
+    - family: MeQuran
+      fonts:
+        - asset: assets/fonts/me_quran.ttf
+
+    - family: SurahName
+      fonts:
+        - asset: assets/fonts/sura_names.ttf
+
+    # Uthmani Fonts
+    - family: Uthmani
+      fonts:
+        - asset: assets/fonts/uthmanic_hafs_v22.ttf
+
+    - family: DigitalKhattQuranic
+      fonts:
+        - asset: assets/fonts/DigitalKhattQuranic.otf
+
+    - family: DigitalKhattV2
+      fonts:
+        - asset: assets/fonts/DigitalKhattV2.otf
+
+    - family: HusrevHatti
+      fonts:
+        - asset: assets/fonts/Husrev_hattı.ttf
+
+    # IndoPak Fonts
+    - family: IndoPakNastaleeq
+      fonts:
+        - asset: assets/fonts/IndoPak_nastaleeq.ttf
+
+    - family: DigitalKhattIndoPak
+      fonts:
+        - asset: assets/fonts/DigitalKhattindoPak.otf
+
+    - family: NotoNastaliqUrdu
+      fonts:
+        - asset: assets/fonts/NotoNastaliqUrdu-Regular.ttf
+
+    - family: NotoKufiArabic
+      fonts:
+        - asset: assets/fonts/NotoKufiArabic.ttf
+
+# App Icon Configuration
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/app_logo.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#1B7D4E"
+  adaptive_icon_foreground: "assets/images/app_logo.png"
+  remove_alpha_ios: true

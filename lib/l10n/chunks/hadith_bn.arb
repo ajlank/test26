@@ -1,0 +1,84 @@
+{
+  "@_HADITH_SECTION": "Hadith feature strings",
+
+  "hadith": "হাদিস",
+  "searchHadith": "হাদিস খুঁজুন",
+  "jumpHadith": "জাম্প",
+  "dailyHadith": "দৈনিক",
+  "hadithSearch": "হাদিস অনুসন্ধান",
+  "hadithHomePage": "হাদিস হোম পেজ",
+  "searchHadithNumberAndWord": "হাদিস নম্বর / শব্দ দিয়ে খুঁজুন",
+  "selectBooks": "বই নির্বাচন",
+  "selectBookOrSearchAllBooks": "বই নির্বাচন বা সকল বই খুঁজুন",
+  "selectSearchMethod": "সার্চ মেথড নির্বাচন",
+  "subjectwise": "বিষয়ভিত্তিক",
+  "searchByChapterName": "অধ্যায়ের নাম দিয়ে খুঁজুন",
+
+  "hadithNumber": "হাদিস : {number}",
+  "@hadithNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithNoLabel": "হাদিস নং: {number}",
+  "@hadithNoLabel": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithRange": "হাদিস রেঞ্জ: {start} - {end}",
+  "@hadithRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithCount": "হাদিস",
+  "totalHadithCount": "{count} টি হাদিস",
+  "@totalHadithCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+
+  "hadithDetailFooter": "এই হাদিসটি সহীহ বুখারী থেকে সংগৃহীত। আরও বিস্তারিত জানতে রেফারেন্স দেখুন।",
+  "hadithCopiedToClipboard": "হাদিস ক্লিপবোর্ডে কপি করা হয়েছে",
+  "hadithBookmarked": "হাদিস বুকমার্ক করা হয়েছে",
+
+  "sahihBukhari": "সহীহ বুখারী",
+  "bookOfFaith": "ঈমানের অধ্যায়",
+  "sahih": "সহীহ",
+  "narratedByUmar": "বর্ণনাকারী: উমর ইবনুল খাত্তাব (রা.)",
+  "hadithTranslationExample": "কাজগুলি নিয়ত অনুসারে বিবেচিত হয় এবং একজন ব্যক্তি তার নিয়ত অনুসারে প্রতিদান পাবে। তাই যে দুনিয়াবী সুবিধার জন্য বা কোনো মহিলাকে বিয়ে করার জন্য হিজরত করেছে, তার হিজরত সেটার জন্যই যার জন্য সে হিজরত করেছে।",
+  "thisIsNote": "এটি একটি নোট",
+  "hadithFooterExample": "এই হাদিসটি সহীহ বুখারী, বই ১, হাদিস ১ থেকে",
+
+  "jumpToHadith": "সরাসরি হাদিসে যান",
+  "selectHadithBook": "হাদিসের বই নির্বাচন করুন",
+  "hadithBookPlaceholder": "হাদিসের বই নির্বাচন করুন",
+  "hadithNumberPlaceholder": "হাদিস নম্বর লিখুন",
+  "pleaseSelectBookFirst": "প্রথমে বই নির্বাচন করুন",
+  "pleaseEnterHadithNumber": "হাদিস নম্বর লিখুন",
+  "invalidHadithNumber": "অবৈধ হাদিস নম্বর",
+  "hadithNumberMustBeFourDigits": "হাদিস নম্বর ১-৪ ডিজিট হতে হবে",
+  "hadithNotFound": "হাদিস পাওয়া যায়নি",
+  "copyFullHadith": "সম্পূর্ণ হাদিস কপি",
+
+  "learnHadithDaily": "হাদিস শিখুন প্রতিদিন",
+  "learnHadithDailySubtitle": "নিয়মিত পড়া ও শোনার মাধ্যমে দৈনিক অভ্যাস গড়ে তুলুন",
+
+  "downloadBook": "বই ডাউনলোড করুন",
+  "downloadBookConfirmation": "আপনি কি এই বইটি ডাউনলোড করতে চান? আপনি যদি Wi-Fi এ সংযুক্ত না থাকেন তাহলে মোবাইল ডেটা ব্যবহার হবে।",
+  "downloadAll": "সব ডাউনলোড করুন",
+  "downloadAllConfirmation": "আপনি কি সব আইটেম ডাউনলোড করতে চান? আপনি যদি Wi-Fi এ সংযুক্ত না থাকেন তাহলে মোবাইল ডেটা ব্যবহার হবে।"
+}

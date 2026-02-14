@@ -1,0 +1,23 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // User data: allow authenticated users to read/write only their own data
+    // Document structure: user_data/{email}/hadith/{docId}
+    //                    user_data/{email}/quran/{docId}
+    //                    user_data/{email}/dua/{docId}
+    //                    user_data/{email}/folders/{folderId}
+    //                    user_data/{email}/meta/sync
+    match /user_data/{email}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.token.email == email;
+    }
+
+    // Remote notice: app updates and announcements
+    // Read: all users (to display notices in app)
+    // Write: only authenticated admins
+    match /remote-notice/{document=**} {
+      allow read: if true;
+      allow write: if request.auth != null &&
+        request.auth.token.email in ['hr.maxcode@gmail.com', 'devsufi@gmail.com'];
+    }
+  }
+}

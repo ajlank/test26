@@ -1,0 +1,113 @@
+{
+  "@_CALENDAR_DATE_SECTION": "Calendar and Date strings",
+
+  "islamicCalendar": "ইসলামিক ক্যালেন্ডার",
+  "calendar": "ক্যালেন্ডার",
+  "islamicEvents": "ইসলামিক ইভেন্টস",
+  "upcomingEvents": "আসন্ন ইভেন্টস",
+  "noUpcomingEvents": "কোনো আসন্ন ইভেন্ট নেই",
+  "today": "আজ",
+  "hijriDate": "হিজরি তারিখ",
+  "gregorianDate": "গ্রেগরিয়ান তারিখ",
+  "nowLabel": "এখন",
+  "weekLabel": "সপ্তাহ",
+  "monthLabel": "মাস",
+
+  "januaryFull": "জানুয়ারি",
+  "februaryFull": "ফেব্রুয়ারি",
+  "marchFull": "মার্চ",
+  "aprilFull": "এপ্রিল",
+  "mayFull": "মে",
+  "juneFull": "জুন",
+  "julyFull": "জুলাই",
+  "augustFull": "আগস্ট",
+  "septemberFull": "সেপ্টেম্বর",
+  "octoberFull": "অক্টোবর",
+  "novemberFull": "নভেম্বর",
+  "decemberFull": "ডিসেম্বর",
+
+  "mondayFull": "সোমবার",
+  "tuesdayFull": "মঙ্গলবার",
+  "wednesdayFull": "বুধবার",
+  "thursdayFull": "বৃহস্পতিবার",
+  "fridayFull": "শুক্রবার",
+  "saturdayFull": "শনিবার",
+  "sundayFull": "রবিবার",
+
+  "sunShort": "রবি",
+  "monShort": "সোম",
+  "tueShort": "মঙ্গল",
+  "wedShort": "বুধ",
+  "thuShort": "বৃহ",
+  "friShort": "শুক্র",
+  "satShort": "শনি",
+
+  "muharram": "মুহাররম",
+  "safar": "সফর",
+  "rabiAlAwwal": "রবিউল আউয়াল",
+  "rabiAlThani": "রবিউস সানি",
+  "jumadaAlAwwal": "জুমাদাল উলা",
+  "jumadaAlThani": "জুমাদাল আখিরাহ",
+  "rajab": "রজব",
+  "shaban": "শাবান",
+  "ramadan": "রমজান",
+  "shawwal": "শাওয়াল",
+  "dhuAlQidah": "যিলকদ",
+  "dhuAlHijjah": "যিলহজ",
+
+  "countdownHoursMinutes": "{hours} ঘন্টা {minutes} মিনিট",
+  "@countdownHoursMinutes": {
+    "placeholders": {
+      "hours": {"type": "int"},
+      "minutes": {"type": "int"}
+    }
+  },
+  "countdownMinutesSeconds": "{minutes} মিনিট {seconds} সেকেন্ড",
+  "@countdownMinutesSeconds": {
+    "placeholders": {
+      "minutes": {"type": "int"},
+      "seconds": {"type": "int"}
+    }
+  },
+  "inCountdownHoursMinutes": "{hours} ঘন্টা {minutes} মিনিট পর",
+  "@inCountdownHoursMinutes": {
+    "placeholders": {
+      "hours": {"type": "int"},
+      "minutes": {"type": "int"}
+    }
+  },
+  "afterCountdownTime": "{time} মিনিট পর",
+  "@afterCountdownTime": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "inCountdownMinutes": "{minutes} মিনিট পর",
+  "@inCountdownMinutes": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "todayWithDate": "আজ, {day} {month}",
+  "@todayWithDate": {
+    "placeholders": {
+      "day": {"type": "int"},
+      "month": {"type": "String"}
+    }
+  },
+  "dateWithMonth": "{day} {month}",
+  "@dateWithMonth": {
+    "placeholders": {
+      "day": {"type": "int"},
+      "month": {"type": "String"}
+    }
+  },
+  "hijriDateFull": "{day} {month} {year}",
+  "@hijriDateFull": {
+    "placeholders": {
+      "day": {"type": "int"},
+      "month": {"type": "String"},
+      "year": {"type": "int"}
+    }
+  }
+}

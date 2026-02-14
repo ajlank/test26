@@ -1,0 +1,84 @@
+{
+  "@_HADITH_SECTION": "Hadith feature strings",
+
+  "hadith": "Hadith",
+  "searchHadith": "Search Hadith",
+  "jumpHadith": "Jump",
+  "dailyHadith": "Daily",
+  "hadithSearch": "Hadith Search",
+  "hadithHomePage": "Hadith Home Page",
+  "searchHadithNumberAndWord": "Search by Hadith Number / Word",
+  "selectBooks": "Select Books",
+  "selectBookOrSearchAllBooks": "Select Book / Search All Books",
+  "selectSearchMethod": "Select Search Method",
+  "subjectwise": "Subjectwise",
+  "searchByChapterName": "Search by chapter name",
+
+  "hadithNumber": "Hadith : {number}",
+  "@hadithNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "hadithNoLabel": "Hadith No: {number}",
+  "@hadithNoLabel": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithRange": "Hadith: {start} - {end}",
+  "@hadithRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "hadithCount": "Hadith",
+  "totalHadithCount": "{count} Hadiths",
+  "@totalHadithCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+
+  "hadithDetailFooter": "This hadith is collected from Sahih Bukhari. See reference for more details.",
+  "hadithCopiedToClipboard": "Hadith copied to clipboard",
+  "hadithBookmarked": "Hadith bookmarked",
+
+  "sahihBukhari": "Sahih Bukhari",
+  "bookOfFaith": "Book of Faith",
+  "sahih": "Sahih",
+  "narratedByUmar": "Narrated by Umar ibn al-Khattab (RA)",
+  "hadithTranslationExample": "The deeds are considered by the intentions, and a person will get the reward according to what he has intended. So whoever emigrated for worldly benefits or for a woman to marry, his emigration was for what he emigrated for.",
+  "thisIsNote": "this is note",
+  "hadithFooterExample": "This hadith is from Sahih Bukhari, Book 1, Hadith 1",
+
+  "jumpToHadith": "Jump to Hadith",
+  "selectHadithBook": "Select Hadith Book",
+  "hadithBookPlaceholder": "Select a hadith book",
+  "hadithNumberPlaceholder": "Enter hadith number",
+  "pleaseSelectBookFirst": "Please select a book first",
+  "pleaseEnterHadithNumber": "Please enter hadith number",
+  "invalidHadithNumber": "Invalid hadith number",
+  "hadithNumberMustBeFourDigits": "Hadith number must be 1-4 digits",
+  "hadithNotFound": "Hadith not found",
+  "copyFullHadith": "Copy Full Hadith",
+
+  "learnHadithDaily": "Learn Hadith Daily",
+  "learnHadithDailySubtitle": "Build a daily habit by reading, listening regularly.",
+
+  "downloadBook": "Download Book",
+  "downloadBookConfirmation": "Do you want to download this book? This will use mobile data if you are not connected to Wi-Fi.",
+  "downloadAll": "Download All",
+  "downloadAllConfirmation": "Do you want to download all items? This will use mobile data if you are not connected to Wi-Fi."
+}

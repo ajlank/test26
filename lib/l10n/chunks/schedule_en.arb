@@ -1,0 +1,47 @@
+{
+  "@_SCHEDULE_SECTION": "Schedule and Plan feature strings",
+
+  "schedule": "Schedule",
+  "scheduleDuas": "Schedule Duas",
+  "scheduleTime": "Schedule time",
+  "daysLeft": "days left",
+  "noSchedulePlansFound": "No schedule plans found",
+  "noMemorizationPlansFound": "No memorization plans found",
+  "editSchedule": "Edit Schedule",
+  "enableNotifications": "Enable Notifications",
+  "setTime": "Set Time",
+  "enterPlanName": "Enter plan name",
+  "estimatedDays": "Estimated Days",
+  "enterEstimatedDays": "Enter days",
+  "deletePlan": "Delete Plan",
+  "createSchedulePlan": "Create Schedule Plan",
+  "planNameCannotBeEmpty": "Plan name cannot be empty",
+  "planNameTooShort": "Plan name must be at least 3 characters",
+  "planNameTooLong": "Plan name cannot exceed 50 characters",
+  "enableNotification": "Enable Notification",
+  "notificationTime": "Notification Time",
+  "deleteScheduleConfirmation": "Are you sure you want to delete this schedule?",
+  "addToSchedule": "Add to Schedule",
+  "searchSchedulePlans": "Search schedule plans",
+  "createPlan": "Create Plan",
+  "createPlanToStartScheduling": "Create a plan to start scheduling",
+  "schedulePlanCreated": "Schedule plan created",
+  "schedulePlanUpdated": "Schedule plan updated",
+  "schedulePlanDeleted": "Schedule plan deleted",
+  "failedToCreateSchedulePlan": "Failed to create schedule plan",
+  "failedToUpdateSchedulePlan": "Failed to update schedule plan",
+  "failedToDeleteSchedulePlan": "Failed to delete schedule plan",
+  "planNameAlreadyExists": "A plan with this name already exists",
+  "duaAddedToSchedule": "Dua added to {planName}",
+  "@duaAddedToSchedule": {
+    "placeholders": {
+      "planName": {"type": "String"}
+    }
+  },
+  "duaRemovedFromSchedule": "Dua removed from schedule",
+  "failedToAddDuaToSchedule": "Failed to add dua to schedule",
+  "failedToRemoveDuaFromSchedule": "Failed to remove dua from schedule",
+  "scheduleUpdated": "Schedule updated",
+  "failedToUpdateSchedule": "Failed to update schedule",
+  "noTimeSet": "No time set"
+}

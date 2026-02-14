@@ -1,0 +1,94 @@
+{
+  "@_SETTINGS_SECTION": "Settings feature strings",
+
+  "generalSettings": "General Settings",
+  "keepScreenOn": "Keep Screen On",
+  "notificationSettings": "Notification Settings",
+  "settingsFeatureComingSoon": "Settings feature coming soon",
+  "version": "Version {version}",
+  "@version": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+
+  "viewSettings": "View Settings",
+  "showArabic": "Show Arabic",
+  "showTranslation": "Show Translation",
+  "showReference": "Show Reference",
+  "showChapter": "Show Chapter",
+  "tashkeel": "Tashkeel",
+  "tajweedColor": "Tajweed Color",
+  "viewTajweedRules": "View Tajweed Rules",
+  "wordByWord": "Word by Word",
+  "selectLanguage": "Select Language",
+  "arabicOrTranslationRequired": "At least Arabic or Translation must be enabled",
+
+  "fontSettings": "Font Settings",
+  "arabicFont": "Arabic Font",
+
+  "themeSettings": "Theme Settings",
+
+  "audioSettings": "Audio Settings",
+  "onlineAudioStream": "Online Audio Stream",
+  "startSurah": "Start Surah",
+  "endSurah": "End Surah",
+  "selectReciter": "Select Reciter",
+  "ayahRepeat": "Ayah Repeat",
+  "playbackSpeed": "Playback Speed",
+  "playAudio": "Play Audio",
+  "selectStart": "Select Start",
+  "selectEnd": "Select End",
+
+  "memorizationSettings": "Memorization Settings",
+
+  "settingsSupportTitle": "Keep One Ummah app Safe from Ads",
+  "settingsSupportBody": "He who called (people) to Righteousness, there would be rewards (assured) for him like the rewards of those who adhered to it, without their rewards being diminished in any respect.",
+  "settingsSupportReference": "-Sahih Muslim: 2674",
+  "settingsSupportCta": "I Want to Support",
+
+  "mainMenu": "Main Menu",
+  "supportUs": "Support Us",
+  "others": "Others",
+  "privacyPolicy": "Privacy Policy",
+  "copyrightWarning": "Copyright Warning",
+  "aboutUs": "About Us",
+  "aboutThisApp": "About This App",
+  "thanksAndCredit": "Thanks & Credit",
+  "contactUs": "Contact Us",
+  "giveRating": "Give Rating",
+  "shareApp": "Share App",
+  "visitWebsite": "Visit Website",
+  "goToDemoPage": "Go to Demo Page",
+
+  "features": "Features",
+  "readAndListen": "Read & Listen",
+  "propheticSayings": "Prophetic Sayings",
+  "supplications": "Supplications",
+  "islamicDates": "Islamic Dates",
+  "donate": "Donate",
+
+  "dailyNotification": "Daily Notification",
+  "dailyNotificationDesc": "Receive daily reminders",
+  "notificationNext": "Next:",
+
+  "syncWithGoogle": "Sync with Google",
+  "syncWithGoogleMessage": "To save your collection, sync with Google.",
+  "signedIn": "Signed in successfully",
+  "signedOut": "Signed out successfully",
+  "signInFailed": "Sign in failed",
+
+  "importSuccess": "Import successful",
+  "exportSuccess": "Export successful",
+  "invalidFileFormat": "Invalid file format",
+  "importButton": "Import",
+  "exportButton": "Export",
+  "exportDialogMessage1": "To backup your bookmarks and pins, ",
+  "exportDialogExportWord": "'Export'",
+  "exportDialogMessage2": " click the button and select a folder.",
+  "exportDialogMessage3": "To restore your previously backed up bookmarks and pins, ",
+  "exportDialogImportWord": "'Import'",
+  "exportDialogMessage4": " click the button and select your backup file."
+}

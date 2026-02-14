@@ -1,0 +1,17 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <!-- Maghrib - Sunset with mountains -->
+
+  <!-- Sun (setting) -->
+  <circle cx="50" cy="45" r="18" fill="#ff8c42" />
+
+  <!-- Mountains -->
+  <path d="M 5 70 L 30 45 L 50 60 L 70 42 L 95 70 Z" fill="#1f77b4" />
+
+  <!-- Ground/horizon: RECT CHANGED TO POLYGON (TRAPEZOID) -->
+  <polygon points="5,70 95,70 75,80 25,80" fill="#2ca02c" />
+
+  <!-- Water lines -->
+  <g stroke="#1a7a1a" stroke-width="3" stroke-linecap="round">
+    <line x1="15" y1="74" x2="85" y2="74" />
+  </g>
+</svg>

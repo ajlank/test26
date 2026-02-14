@@ -1,0 +1,111 @@
+{
+  "@_CALENDAR_DATE_SECTION": "Calendar and Date strings",
+
+  "islamicCalendar": "Islamic Calendar",
+  "calendar": "Calendar",
+  "islamicEvents": "Islamic Events",
+  "upcomingEvents": "Upcoming Events",
+  "noUpcomingEvents": "No upcoming events",
+  "today": "Today",
+  "hijriDate": "Hijri Date",
+  "gregorianDate": "Gregorian Date",
+  "nowLabel": "Now",
+  "weekLabel": "Week",
+  "monthLabel": "Month",
+
+  "januaryFull": "January",
+  "februaryFull": "February",
+  "marchFull": "March",
+  "aprilFull": "April",
+  "mayFull": "May",
+  "juneFull": "June",
+  "julyFull": "July",
+  "augustFull": "August",
+  "septemberFull": "September",
+  "octoberFull": "October",
+  "novemberFull": "November",
+  "decemberFull": "December",
+
+  "mondayFull": "Monday",
+  "tuesdayFull": "Tuesday",
+  "wednesdayFull": "Wednesday",
+  "thursdayFull": "Thursday",
+  "fridayFull": "Friday",
+  "saturdayFull": "Saturday",
+  "sundayFull": "Sunday",
+  "sunShort": "Sun",
+  "monShort": "Mon",
+  "tueShort": "Tue",
+  "wedShort": "Wed",
+  "thuShort": "Thu",
+  "friShort": "Fri",
+  "satShort": "Sat",
+  "muharram": "Muharram",
+  "safar": "Safar",
+  "rabiAlAwwal": "Rabi' al-Awwal",
+  "rabiAlThani": "Rabi' al-Thani",
+  "jumadaAlAwwal": "Jumada al-Awwal",
+  "jumadaAlThani": "Jumada al-Thani",
+  "rajab": "Rajab",
+  "shaban": "Sha'ban",
+  "ramadan": "Ramadan",
+  "shawwal": "Shawwal",
+  "dhuAlQidah": "Dhu al-Qi'dah",
+  "dhuAlHijjah": "Dhu al-Hijjah",
+
+  "countdownHoursMinutes": "{hours}h {minutes}m",
+  "@countdownHoursMinutes": {
+    "placeholders": {
+      "hours": {"type": "int"},
+      "minutes": {"type": "int"}
+    }
+  },
+  "countdownMinutesSeconds": "{minutes}m {seconds}s",
+  "@countdownMinutesSeconds": {
+    "placeholders": {
+      "minutes": {"type": "int"},
+      "seconds": {"type": "int"}
+    }
+  },
+  "inCountdownHoursMinutes": "in {hours}h {minutes}m",
+  "@inCountdownHoursMinutes": {
+    "placeholders": {
+      "hours": {"type": "int"},
+      "minutes": {"type": "int"}
+    }
+  },
+  "afterCountdownTime": "after {time} mins",
+  "@afterCountdownTime": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "inCountdownMinutes": "in {minutes}m",
+  "@inCountdownMinutes": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "todayWithDate": "Today, {day} {month}",
+  "@todayWithDate": {
+    "placeholders": {
+      "day": {"type": "int"},
+      "month": {"type": "String"}
+    }
+  },
+  "dateWithMonth": "{day} {month}",
+  "@dateWithMonth": {
+    "placeholders": {
+      "day": {"type": "int"},
+      "month": {"type": "String"}
+    }
+  },
+  "hijriDateFull": "{day} {month} {year}",
+  "@hijriDateFull": {
+    "placeholders": {
+      "day": {"type": "int"},
+      "month": {"type": "String"},
+      "year": {"type": "int"}
+    }
+  }
+}

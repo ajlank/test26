@@ -1,0 +1,93 @@
+{
+  "@_SALAH_PRAYER_SECTION": "Salah and Prayer times feature strings",
+
+  "salah": "Salah",
+  "salahTrackerTitle": "Salah Tracker",
+  "salahTrackerQuote": "Surely the prayers at fixed hours have been enjoined upon the believers.",
+  "todaysPrayers": "Today's Prayers",
+  "weeklyOverview": "Weekly Overview",
+  "weeklyProgress": "Weekly Progress",
+  "byPrayer": "By Prayer",
+  "prayersCompleted": "{completed} of {total} prayers completed",
+  "@prayersCompleted": {
+    "placeholders": {
+      "completed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "prayed": "prayed",
+  "yourProgress": "Your progress",
+  "markAllAsPrayed": "Mark all as prayed",
+  "unmarkAllAsPrayed": "Unmark all prayers",
+
+  "fajr": "Fajr",
+  "sunrise": "Sunrise",
+  "dhuhr": "Dhuhr",
+  "asr": "Asr",
+  "sunset": "Sunset",
+  "maghrib": "Maghrib",
+  "isha": "Isha",
+  "imsak": "Imsak",
+  "suhoor": "Suhoor",
+  "iftar": "Iftar",
+  "duha": "Duha",
+
+  "duhaTime": "Duha Time",
+  "prohibitedTime": "Prohibited",
+  "duhaTimeRange": "Duha: {startTime} - {endTime}",
+  "@duhaTimeRange": {
+    "placeholders": {
+      "startTime": {
+        "type": "String"
+      },
+      "endTime": {
+        "type": "String"
+      }
+    }
+  },
+
+  "nextPrayerIn": "{prayer} in {countdown}",
+  "@nextPrayerIn": {
+    "placeholders": {
+      "prayer": {
+        "type": "String"
+      },
+      "countdown": {
+        "type": "String"
+      }
+    }
+  },
+  "imsakWithTime": "Imsak {time}",
+  "@imsakWithTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sunriseWithTime": "Sunrise {time}",
+  "@sunriseWithTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+
+  "qibla": "Qibla",
+  "mosque": "Mosque",
+  "hajj": "Hajj",
+  "siyam": "Siyam",
+  "zakat": "Zakat",
+  "halal": "Halal",
+  "sihr": "Sihr",
+  "namesOfAllah": "99 Names",
+
+  "prayerTimesLabel": "Prayer Times",
+  "prayerTimesNotification": "Prayer Times Notification",
+  "prayerTimesNotificationDesc": "Show prayer times in notification bar"
+}

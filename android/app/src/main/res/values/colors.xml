@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1B7D4E</color>
+
+    <!-- Widget Light Theme -->
+    <color name="widget_bg">#FFFFFF</color>
+    <color name="widget_bg_semi">#F5F5F5</color>
+    <color name="widget_border">#E0E0E0</color>
+    <color name="widget_primary">#06985C</color>
+    <color name="widget_primary_dark">#1B7D4E</color>
+    <color name="widget_text_primary">#282E29</color>
+    <color name="widget_text_secondary">#686D69</color>
+    <color name="widget_current_highlight">#06985C</color>
+    <color name="widget_completed">#4CAF50</color>
+
+    <!-- Flutter V3 Design Colors -->
+    <color name="widget_header_bg">#06985C</color>
+    <color name="widget_header_bg_end">#05874F</color>
+    <color name="widget_prayer_time_color">#F8F6D2</color>
+    <color name="widget_white">#FFFFFF</color>
+    <color name="widget_white_90">#E6FFFFFF</color>
+    <color name="widget_white_80">#CCFFFFFF</color>
+    <color name="widget_white_20">#33FFFFFF</color>
+    <color name="widget_white_15">#26FFFFFF</color>
+
+    <!-- Widget Dark Theme -->
+    <color name="widget_bg_dark">#1E1E1E</color>
+    <color name="widget_bg_semi_dark">#2D2D2D</color>
+    <color name="widget_border_dark">#424242</color>
+    <color name="widget_text_primary_dark">#FFFFFF</color>
+    <color name="widget_text_secondary_dark">#BDBDBD</color>
+</resources>

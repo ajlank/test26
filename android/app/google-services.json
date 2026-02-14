@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "192906393326",
+    "project_id": "one-ummah-devsufi",
+    "storage_bucket": "one-ummah-devsufi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:192906393326:android:5e182b9b7faf9ddc69a5ff",
+        "android_client_info": {
+          "package_name": "com.ihadis.one_ummah"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "192906393326-r7ar4n2cvg3t1ilhuu8bk3vj85226kuj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.ihadis.one_ummah",
+            "certificate_hash": "0bb305c45fac6db5730c19f15628f5363295bfbb"
+          }
+        },
+        {
+          "client_id": "192906393326-49ut2rkmdoen5uc0mg0rlaeheqa0ebvg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2-ZmtrYLamcQEHAOt1v5ev-6owAWzdho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "192906393326-49ut2rkmdoen5uc0mg0rlaeheqa0ebvg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "192906393326-rv6s3cfr306uuq9bcq95091gufkarld1.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.oneUmmah"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

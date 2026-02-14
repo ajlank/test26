@@ -1,0 +1,22 @@
+{
+  "@_TASBIH_SECTION": "Tasbih feature strings",
+
+  "tasbih": "Tasbih",
+  "tasbihCategories": "Tasbih Categories",
+  "subhanAllah": "SubhanAllah",
+  "subhanAllahMeaning": "Glory be to Allah",
+  "alhamdulillah": "Alhamdulillah",
+  "alhamdulillahMeaning": "All praise is due to Allah",
+  "allahuAkbar": "Allahu Akbar",
+  "allahuAkbarMeaning": "Allah is the Greatest",
+  "laIlahaIllallah": "La Ilaha Illallah",
+  "laIlahaIllallahMeaning": "There is no god but Allah",
+  "astaghfirullah": "Astaghfirullah",
+  "astaghfirullahMeaning": "I seek forgiveness from Allah",
+  "subhanAllahWaBihamdihi": "SubhanAllahi Wa Bihamdihi",
+  "subhanAllahWaBihamdihiMeaning": "Glory be to Allah and His is the praise",
+  "tasbihCount": "Count",
+  "tasbihReset": "Reset",
+  "tasbihTarget": "Target",
+  "tasbihComplete": "Complete!"
+}

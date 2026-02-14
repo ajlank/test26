@@ -1,0 +1,10 @@
+{
+  "@_RAMADAN_SECTION": "Ramadan feature strings",
+
+  "ramadanCountdown": "রমাদান কাউন্টডাউন",
+  "ramadanMubarak": "রমাদান মুবারক",
+  "ramadanStartsIn": "রমাদান শুরু হতে বাকি",
+  "ramadanEndsIn": "রমাদান শেষ হতে বাকি",
+  "ramadanCalendar": "রমাদান ক্যালেন্ডার",
+  "ofRamadan": "রমাদানের"
+}

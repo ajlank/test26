@@ -1,0 +1,20 @@
+<svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg">
+<!-- Background scroll/paper -->
+<path d="M33.5 8H11.5C10.1193 8 9 9.11929 9 10.5V36.5C9 37.8807 10.1193 39 11.5 39H33.5C34.8807 39 36 37.8807 36 36.5V10.5C36 9.11929 34.8807 8 33.5 8Z" fill="#08A05E"/>
+<!-- Inner white area -->
+<path d="M31.5 10H13.5C12.6716 10 12 10.6716 12 11.5V35.5C12 36.3284 12.6716 37 13.5 37H31.5C32.3284 37 33 36.3284 33 35.5V11.5C33 10.6716 32.3284 10 31.5 10Z" fill="white"/>
+<!-- Check mark 1 -->
+<path d="M16 17L18.5 19.5L24 14" stroke="#08A05E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Line 1 -->
+<path d="M27 16.5H30" stroke="#FFD671" stroke-width="2" stroke-linecap="round"/>
+<!-- Check mark 2 -->
+<path d="M16 25L18.5 27.5L24 22" stroke="#08A05E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Line 2 -->
+<path d="M27 24.5H30" stroke="#FFD671" stroke-width="2" stroke-linecap="round"/>
+<!-- Check mark 3 -->
+<path d="M16 33L18.5 35.5L24 30" stroke="#08A05E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Line 3 -->
+<path d="M27 32.5H30" stroke="#FFD671" stroke-width="2" stroke-linecap="round"/>
+<!-- Star decoration at top -->
+<path d="M22.5 5L23.5 7.5L26 7.5L24 9L25 11.5L22.5 10L20 11.5L21 9L19 7.5L21.5 7.5L22.5 5Z" fill="#FFD671"/>
+</svg>

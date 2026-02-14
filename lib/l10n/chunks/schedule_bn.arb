@@ -1,0 +1,47 @@
+{
+  "@_SCHEDULE_SECTION": "Schedule and Plan feature strings",
+
+  "schedule": "শিডিউল",
+  "scheduleDuas": "দোয়া শিডিউল",
+  "scheduleTime": "শিডিউল",
+  "daysLeft": "দিন বাকি",
+  "noSchedulePlansFound": "কোনো শিডিউল পাওয়া যায়নি",
+  "noMemorizationPlansFound": "কোনো মুখস্থ পরিকল্পনা পাওয়া যায়নি",
+  "editSchedule": "সিডিউল সম্পাদনা",
+  "enableNotifications": "নোটিফিকেশন সক্রিয় করুন",
+  "setTime": "সময় সেট করুন",
+  "enterPlanName": "প্ল্যানের নাম লিখুন",
+  "estimatedDays": "আনুমানিক দিন",
+  "enterEstimatedDays": "দিন লিখুন",
+  "deletePlan": "প্ল্যান মুছুন",
+  "createSchedulePlan": "শিডিউল প্ল্যান তৈরি করুন",
+  "planNameCannotBeEmpty": "প্ল্যানের নাম খালি রাখা যাবে না",
+  "planNameTooShort": "প্ল্যানের নাম কমপক্ষে ৩ অক্ষরের হতে হবে",
+  "planNameTooLong": "প্ল্যানের নাম ৫০ অক্ষরের বেশি হতে পারবে না",
+  "enableNotification": "নোটিফিকেশন সক্রিয় করুন",
+  "notificationTime": "নোটিফিকেশনের সময়",
+  "deleteScheduleConfirmation": "আপনি কি এই শিডিউল মুছে ফেলতে চান?",
+  "addToSchedule": "শিডিউলতে যোগ করুন",
+  "searchSchedulePlans": "শিডিউল প্ল্যান খুঁজুন",
+  "createPlan": "প্ল্যান তৈরি করুন",
+  "createPlanToStartScheduling": "শিডিউল শুরু করতে একটি প্ল্যান তৈরি করুন",
+  "schedulePlanCreated": "শিডিউল প্ল্যান তৈরি হয়েছে",
+  "schedulePlanUpdated": "শিডিউল প্ল্যান আপডেট হয়েছে",
+  "schedulePlanDeleted": "শিডিউল প্ল্যান মুছে ফেলা হয়েছে",
+  "failedToCreateSchedulePlan": "শিডিউল প্ল্যান তৈরি করতে ব্যর্থ",
+  "failedToUpdateSchedulePlan": "শিডিউল প্ল্যান আপডেট করতে ব্যর্থ",
+  "failedToDeleteSchedulePlan": "শিডিউল প্ল্যান মুছতে ব্যর্থ",
+  "planNameAlreadyExists": "এই নামে একটি প্ল্যান ইতিমধ্যে আছে",
+  "duaAddedToSchedule": "{planName}-এ দোয়া যোগ করা হয়েছে",
+  "@duaAddedToSchedule": {
+    "placeholders": {
+      "planName": {"type": "String"}
+    }
+  },
+  "duaRemovedFromSchedule": "শিডিউল থেকে দোয়া সরানো হয়েছে",
+  "failedToAddDuaToSchedule": "শিডিউলতে দোয়া যোগ করতে ব্যর্থ",
+  "failedToRemoveDuaFromSchedule": "শিডিউল থেকে দোয়া সরাতে ব্যর্থ",
+  "scheduleUpdated": "শিডিউল আপডেট হয়েছে",
+  "failedToUpdateSchedule": "শিডিউল আপডেট করতে ব্যর্থ",
+  "noTimeSet": "সময় সেট করা হয়নি"
+}
