@@ -248,10 +248,28 @@ class CompassBackgroundPainter extends CustomPainter {
       fontSize: 12,
       fontWeight: FontWeight.bold,
     );
+    // Adjust text position to be slightly inner
+    final textRadius = radius - 13;
+
     // Note: 'N' is replaced by the Kaaba icon in the main Stack
-    _drawText(canvas, "S", Offset(center.dx, center.dy + radius), textStyle);
-    _drawText(canvas, "E", Offset(center.dx + radius, center.dy), textStyle);
-    _drawText(canvas, "W", Offset(center.dx - radius, center.dy), textStyle);
+    _drawText(
+      canvas,
+      "S",
+      Offset(center.dx, center.dy + textRadius),
+      textStyle,
+    );
+    _drawText(
+      canvas,
+      "E",
+      Offset(center.dx + textRadius, center.dy),
+      textStyle,
+    );
+    _drawText(
+      canvas,
+      "W",
+      Offset(center.dx - textRadius, center.dy),
+      textStyle,
+    );
   }
 
   void _drawText(Canvas canvas, String text, Offset position, TextStyle style) {
