@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:one_ummah/core/config/app_color.dart';
 import 'package:one_ummah/features/names_of_allah/presentation/pages/names_of_allah_page.dart';
+import 'package:one_ummah/features/qibla_direction/qibla_direction.dart';
 import 'package:one_ummah/features/quran/quran_details/presentation/widgets/bookmark_bottom_sheet.dart';
 import 'package:one_ummah/core/config/app_theme_color.dart';
 import 'package:one_ummah/core/static/svg_path.dart';
@@ -38,6 +39,30 @@ class DemoHomePage extends StatelessWidget {
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
+                SizedBox(
+                  width: double.infinity,
+                  height: fiftySixPx,
+                  child: ElevatedButton(
+                    onPressed: () {
+                      context.navigatorPush(const QiblaScreen());
+                    },
+                    style: ElevatedButton.styleFrom(
+                      backgroundColor: AppColor.primaryColorLight100,
+                      foregroundColor: AppColor.white,
+                      shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(eightPx),
+                      ),
+                    ),
+                    child: Text(
+                      'Qibla Direction',
+                      style: context.textTheme.titleMedium?.copyWith(
+                        color: AppColor.white,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                ),
+                gapH10,
                 SizedBox(
                   width: double.infinity,
                   height: fiftySixPx,
